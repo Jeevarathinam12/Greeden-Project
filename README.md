@@ -71,7 +71,7 @@ The website is designed to work across different screen sizes using Tailwind CSS
 1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+[git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/Jeevarathinam12/Greeden-Project.git)
 ```
 
 2. Open the project folder in VS Code.
